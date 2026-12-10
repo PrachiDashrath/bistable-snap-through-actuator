@@ -28,7 +28,31 @@ The actuator stores elastic energy in a compliant spring-steel beam held in a pr
 
 ## Gallery
 
-_Images coming soon._
+![Bistable assembly — side view](images/01-bistable-assembly-side.png)
+
+*The bistable assembly — pre-buckled spring-steel beam on its base plate, in one stable state.*
+
+![Bistable assembly — top view](images/02-bistable-assembly-top.png)
+
+![Spring and roller close-up](images/03-spring-roller-closeup.png)
+
+*Close-up of the roller / spring end that guides the snap-through motion.*
+
+![Boundary conditions in SimScale](images/05-boundary-conditions.png)
+
+*Boundary conditions — fixed support and enforced displacement at the actuating end.*
+
+![SimScale run setup](images/06-simscale-run-setup.png)
+
+*Non-linear static run in SimScale — 16,757 nodes, displacement, Cauchy stress, von Mises stress and total non-linear strain outputs.*
+
+![Von Mises stress result](images/07-von-mises-stress-result.png)
+
+*Von Mises stress result from the SimScale run.*
+
+![Displacement result](images/08-displacement-result.png)
+
+*Displacement magnitude result — the snap-through stroke developing toward the actuating end.*
 
 ## Tools Used
 
